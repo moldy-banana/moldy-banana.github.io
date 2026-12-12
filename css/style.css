@@ -1,9 +1,155 @@
 * {
     box-sizing: border-box;
+    --border: 1px solid black;
+}
+@media only screen and (max-width: 608px){
+    .dungeon-content {
+        flex-flow: column;
+    }
+   
 }
 
 body {
     background: url(/img/bg-index.png) rgba(244, 216, 216, 0.8);
     background-size: 28em;
     background-blend-mode: multiply;
+    display: flex;
+    flex-flow: column;
+}
+p, a {
+    font-family: monospace;
+}
+h1 {
+    font-family: Helvetica, sans-serif;
+    margin: 0.4em 0 0 0;
+    font-size: 1.8em;
+}
+hr {
+    border: none;
+    border-bottom: var(--border);
+    width: 100%;
+}
+
+/* dungeon  */
+.dungeon-body {
+    background-color: white;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.dungeon-column {
+    height: 100vh;
+    min-width: 40em;
+    max-width: 58vw;
+    border: var(--border);
+    background-color: #fff;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+.dungeon-marquee {
+    min-width: 0;
+    max-width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    max-height: 2em;
+    overflow: hidden;
+    background-color: black;
+    color: white;
+    font-size: 1.002em;
+}
+
+ .dungeon-header {
+    display: flex;
+    min-width: 40vw;
+ }
+
+ .header-erg {
+    min-width: 30%;
+    max-width: 30%;
+ }
+
+.header-img {
+    min-width: 10vw;
+    width: 100%;
+    max-width: 40em;
+}
+.dungeon-content {
+    display: flex;
+    margin-top: 1.4%;
+    flex-flow: row nowrap;
+    justify-content: space-around;
+    width: 100%;
+    height: 100%;
+   
+}
+.dungeon-content-left {
+    min-width: 24em;
+    width: 36vw;
+    max-width: 100%;
+    min-height: 10em;
+    height: 60vh;
+    max-height: 80%;
+    border: var(--border);
+
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+}
+.dungeon-content-right {
+    min-width: 10em;
+    width: 14em;
+    max-width: 100%;
+    min-height: 12em;
+    height: 60vh;
+    max-height: 80%;
+    border: var(--border);
+}
+
+/* dungeon content  */
+.dungeon-content-left, .dungeon-content-right {
+    background-color: #b6d8ed;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+.dungeon-content-left{
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: grey transparent;
+}
+.dungeon-content-left-header, .dungeon-content-right-header {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+.dungeon-content-left-header img {
+    margin-top: -0.8em;
+    width: 22em;
+}
+
+.dungeon-content-right-text {
+    padding: 0 1em 0 1em;
+    text-align: center;
+}
+
+.workouts {
+    margin: 0.8em 0.6em 0 1em;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 0.6em;
+    max-width: 20em;
+}
+.workouts details {
+    background-color: white;
+    padding: 0.4em;
+    border: var(--border);
+}
+.workouts details summary {
+    font-family: monospace;
+}
+#jb-face {
+    width: 8em;
 }
